@@ -1,0 +1,16 @@
+# Secrets
+*.key
+*.pem
+*.env
+secrets/
+
+# Logs
+*.log
+
+# Backups
+backups/*.sql
+backups/*.db
+
+# OS
+.DS_Store
+Thumbs.db

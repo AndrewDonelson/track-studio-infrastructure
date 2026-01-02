@@ -1,0 +1,17 @@
+[Unit]
+Description=TrackStudio Orchestrator
+After=network.target
+
+[Service]
+Type=simple
+User=andrew
+WorkingDirectory=/home/andrew/trackstudio/orchestrator
+Environment="ENVIRONMENT=production"
+ExecStart=/home/andrew/trackstudio/orchestrator/bin/server
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
